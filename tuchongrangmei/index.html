@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图虫_图虫创意摄影社区_正版图片素材平台</title>
+<meta name="description" content="图虫是面向摄影爱好者与创作者的正版图片社区与素材平台，提供高清摄影作品、创意图片、摄影师约拍与版权授权服务。">
+<meta name="keywords" content="图虫,图虫创意,摄影社区,正版图片,图片素材,摄影师,约拍">
+<meta name="author" content="图虫">
+<link rel="canonical" href="https://www.tuchong.com/">
+<meta property="og:title" content="图虫_图虫创意摄影社区_正版图片素材平台">
+<meta property="og:description" content="图虫是面向摄影爱好者与创作者的正版图片社区与素材平台，提供高清摄影作品、创意图片、摄影师约拍与版权授权服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9e7e;
+  --brand-3:#7fd1b9;
+  --ink:#12211d;
+  --ink-2:#3c4f49;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --line:#d8e6e0;
+  --accent:#e8a13a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,29,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#0c1a16}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{
+  display:flex;gap:.35rem;margin-left:auto;align-items:center;
+  list-style:none;padding:0;
+}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:#e2f0ea;color:var(--brand)}
+.menu-btn{
+  display:none;margin-left:auto;
+  border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand);
+}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.5rem 5vw 1rem;gap:.15rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#e8f5ef 0%,#f4f8f6 55%,#eaf3f0 100%);
+  padding:3.5rem 0 3rem;
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4vw,2.9rem);
+  line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:#dff0e9;color:#1a5a4a;border:1px solid #c3e3d7;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  border:none;border-radius:999px;padding:.78rem 1.5rem;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28)}
+.btn-primary:hover{background:#1a5c4c;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--brand-3)}
+.btn-ghost:hover{background:#eef7f2;transform:translateY(-2px)}
+.hero-visual{
+  display:grid;grid-template-columns:1fr 1fr;gap:.7rem;
+}
+.hero-visual figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-visual figure:nth-child(1){grid-row:span 2}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .5s}
+.hero-visual figure:nth-child(1) img{aspect-ratio:3/5.6}
+.hero-visual img:hover{transform:scale(1.05)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual img{aspect-ratio:4/3}
+  .hero-visual figure:nth-child(1) img{aspect-ratio:4/3.6}
+}
+
+/* section common */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:.22em;color:var(--brand-2);font-weight:700;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.4rem 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff}
+.alt2{background:#eef6f2}
+
+/* search & filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  flex:1;min-width:220px;max-width:420px;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;color:var(--ink);background:transparent;padding:.35rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.88rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.34rem .85rem;border-radius:999px;font-size:.85rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-count{font-size:.86rem;color:var(--ink-2)}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(18,33,29,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1rem;margin:0;line-height:1.45}
+.card-body p{font-size:.86rem;color:var(--ink-2);margin:0}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:.5rem;
+  margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+  font-size:.8rem;color:var(--ink-2);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .6rem;font-size:.78rem;color:var(--ink-2);transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fff2e2;border-color:var(--accent);color:#a86a12}
+.icon-btn.saved{background:#e6f5ee;border-color:var(--brand-2);color:var(--brand)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split.rev{grid-template-columns:1fr 1fr}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.3rem 0 .8rem}
+.split p{color:var(--ink-2)}
+.ul-check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.ul-check li{position:relative;padding-left:1.6rem;font-size:.95rem;color:var(--ink-2)}
+.ul-check li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;
+  width:1.15rem;height:1.15rem;border-radius:50%;
+  background:#dff0e9;color:var(--brand);font-size:.72rem;
+  display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+@media (max-width:860px){
+  .split,.split.rev{grid-template-columns:1fr;gap:1.5rem}
+  .split.rev .split-visual{order:-1}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--ink-2);font-size:.84rem}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
+.step{background:#fff;border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line)}
+.step .num{
+  width:2rem;height:2rem;border-radius:10px;background:#e2f0ea;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* articles */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article time{font-size:.78rem;color:var(--brand-2);font-weight:600}
+.article h3{font-size:1.02rem;margin:.45rem 0 .55rem;line-height:1.5}
+.article p{font-size:.88rem;color:var(--ink-2);margin:0 0 .8rem}
+.article .more{font-size:.85rem;color:var(--brand);font-weight:600;border-bottom:1px solid var(--brand-3)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa summary{
+  list-style:none;cursor:pointer;padding:1rem 1.15rem;font-weight:600;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"＋";color:var(--brand);font-weight:700}
+.qa[open] summary::after{content:"－"}
+.qa .a{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* join */
+.join-box{
+  background:linear-gradient(135deg,#1f6f5c,#2f9e7e);
+  color:#fff;border-radius:22px;padding:2.2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(31,111,92,.25);
+}
+.join-box h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.join-box p{margin:0 auto 1.3rem;max-width:600px;color:#e6f5ef;font-size:.95rem}
+.join-box .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.join-box .btn-primary:hover{background:#eaf6f0}
+.join-box .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.join-box .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+footer.site{
+  background:#12211d;color:#c7d6d0;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.86rem}
+.foot-grid a:hover{color:#7fd1b9}
+.foot-brand p{font-size:.86rem;color:#9fb3ac;max-width:320px}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8ea39c;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* floating */
+.to-top{
+  position:fixed;right:4vw;bottom:5vh;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:6vh;transform:translate(-50%,20px);
+  background:#12211d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"图虫",
+  "url":"https://www.tuchong.com/",
+  "description":"图虫是面向摄影爱好者与创作者的正版图片社区与素材平台。",
+  "sameAs":["https://www.tuchong.com/"],
+  "foundingDate":"2026"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"图虫",
+  "url":"https://www.tuchong.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tuchong.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="图虫首页"><span class="dot"></span>图虫</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#license">版权服务</a></li>
+        <li><a href="#articles">摄影资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">入驻投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">正版图片授权</span>
+          <span class="tag">摄影社区</span>
+          <span class="tag">达人约拍</span>
+        </div>
+        <h1>图虫：让每一张<span>原创摄影</span>都被看见、被使用</h1>
+        <p>图虫是连接摄影师、设计师与品牌方的正版图片平台。这里汇集城市人文、自然风光、商业人像与创意视觉作品，支持在线浏览、授权咨询与摄影师约拍。无论是寻找一张能打动人的封面图，还是想让自己的作品被更多人看到，图虫都提供了完整而透明的路径。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#join">成为图虫创作者</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="false">
+        <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="图虫精选的自然风光摄影作品，晨雾中的山峦与湖面" loading="eager"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="图虫城市人文摄影，街头行走的人物与光影" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="图虫夜空摄影作品，雪山与星轨" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Featured Works</div>
+        <h2>图虫精选作品：按主题寻找灵感</h2>
+        <p>输入关键词或切换标签，实时筛选你关心的摄影主题。每一张作品都附带摄影师信息与授权方式说明，方便你快速判断素材是否适合项目使用。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <input type="search" id="searchInput" placeholder="搜索作品关键词，如 城市、黄昏、人像" aria-label="搜索图虫作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </form>
+        <div class="chips" id="chips" role="tablist" aria-label="作品分类">
+          <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-cat="city" role="tab" aria-selected="false">城市人文</button>
+          <button class="chip" data-cat="nature" role="tab" aria-selected="false">自然风光</button>
+          <button class="chip" data-cat="portrait" role="tab" aria-selected="false">人像约拍</button>
+          <button class="chip" data-cat="creative" role="tab" aria-selected="false">创意视觉</button>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
+
+      <div class="gallery" id="gallery">
+
+        <article class="card" data-cat="city" data-key="城市 街道 人文 光影">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70" alt="图虫城市人文摄影：傍晚时分车流穿行的街道" loading="lazy">
+          <div class="card-body">
+            <h3>穿城而过的黄昏车流</h3>
+            <p>用慢门记录城市脉搏，适合城市品牌宣传与栏目头图。</p>
+            <div class="card-meta">
+              <span>城市人文 · 林知遥</span>
+              <button class="icon-btn like" data-base="128">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-key="自然 风光 山峦 晨雾">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="图虫自然风光摄影：晨雾笼罩的森林与远山" loading="lazy">
+          <div class="card-body">
+            <h3>雾起山谷间的清晨</h3>
+            <p>大面积留白与层次分明的山林，适合搭配文字排版使用。</p>
+            <div class="card-meta">
+              <span>自然风光 · 沈墨</span>
+              <button class="icon-btn like" data-base="96">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-key="人像 约拍 自然光 肖像">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="图虫人像约拍作品：自然光下的女性肖像" loading="lazy">
+          <div class="card-body">
+            <h3>自然光下的一帧肖像</h3>
+            <p>柔光与浅景深，呈现克制而真实的情绪表达。</p>
+            <div class="card-meta">
+              <span>人像约拍 · 苏栖</span>
+              <button class="icon-btn like" data-base="211">♥ <span>211</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="creative" data-key="创意 视觉 几何 建筑">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=600&q=70" alt="图虫创意视觉摄影：现代建筑的几何线条与光影" loading="lazy">
+          <div class="card-body">
+            <h3>几何与光的秩序感</h3>
+            <p>建筑立面构成的抽象画面，可延展为品牌视觉主图。</p>
+            <div class="card-meta">
+              <span>创意视觉 · 顾亦白</span>
+              <button class="icon-btn like" data-base="74">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-key="城市 夜景 灯火 天际线">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=70" alt="图虫城市夜景摄影：高楼天际线与灯火倒影" loading="lazy">
+          <div class="card-body">
+            <h3>入夜之后的天际线</h3>
+            <p>蓝调时刻拍摄，冷暖对比明显，适合地产与城市专题。</p>
+            <div class="card-meta">
+              <span>城市人文 · 林知遥</span>
+              <button class="icon-btn like" data-base="163">♥ <span>163</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature" data-key="自然 海岸 浪花 旅行">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="图虫自然风光摄影：海浪拍打沙滩的海岸线" loading="lazy">
+          <div class="card-body">
+            <h3>海岸线的呼吸</h3>
+            <p>俯拍视角下的浪花纹理，适合文旅与生活方式内容。</p>
+            <div class="card-meta">
+              <span>自然风光 · 沈墨</span>
+              <button class="icon-btn like" data-base="139">♥ <span>139</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-key="人像 街拍 情绪 胶片">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="图虫街拍人像作品：胶片色调的男性侧脸" loading="lazy">
+          <div class="card-body">
+            <h3>胶片色调下的街角</h3>
+            <p>保留颗粒质感的城市人像，适合杂志内页与人物专访配图。</p>
+            <div class="card-meta">
+              <span>人像约拍 · 苏栖</span>
+              <button class="icon-btn like" data-base="88">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="creative" data-key="创意 静物 产品 光影">
+          <img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=600&q=70" alt="图虫创意静物摄影：光影下的产品与道具布置" loading="lazy">
+          <div class="card-body">
+            <h3>光影里的产品叙事</h3>
+            <p>硬光与阴影塑造质感，可用于电商详情页与品牌手册。</p>
+            <div class="card-meta">
+              <span>创意视觉 · 顾亦白</span>
+              <button class="icon-btn like" data-base="57">♥ <span>57</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的图虫作品，换个关键词试试，例如「城市」「人像」「风光」。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">About Tuchong</div>
+        <h2>图虫是什么：一个为创作者与使用者双向服务的摄影平台</h2>
+        <p>图虫的定位并不只是图片仓库。它同时承担作品展示、版权确权、授权交易与约拍撮合四类职能，让摄影师的手艺得到合理回报，也让使用方获得清晰、可追溯的素材来源。</p>
+      </div>
+
+      <div class="split">
+        <div class="split-visual">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=760&q=70" alt="图虫摄影师在户外使用相机进行拍摄的工作场景" loading="lazy">
+        </div>
+        <div>
+          <h3>从一张照片出发的完整链路</h3>
+          <p>在图虫，一张作品的旅程从上传开始。摄影师提交原始文件后，平台会记录拍摄时间、设备信息与作者身份，形成可核验的作品档案；使用者则可以通过分类、标签与关键词检索，快速定位到符合风格的图片，并在页面内查看授权范围与价格区间。</p>
+          <p>这条链路的意义在于减少沟通成本。过去，委托方需要反复确认图片是否可用、能否商用、是否含有人物肖像授权；而在图虫，这些信息会随作品一同呈现，避免后续纠纷，也让原创者的劳动得到尊重。</p>
+          <ul class="ul-check">
+            <li>作品档案记录作者、时间与设备信息</li>
+            <li>授权范围、可用场景与限制条件清晰列出</li>
+            <li>支持按行业与风格建立长期合作收藏夹</li>
+            <li>约拍需求可直接发起，摄影师响应时间可查</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:2.4rem">
+        <div class="stat"><b>68万+</b><small>图虫登记原创作品</small></div>
+        <div class="stat"><b>3.2万</b><small>认证摄影师与视觉创作者</small></div>
+        <div class="stat"><b>24小时</b><small>平均授权咨询响应时间</small></div>
+        <div class="stat"><b>92%</b><small>合作方复购与续约比例</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="license" class="alt2">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">License &amp; Service</div>
+        <h2>正版图片授权：在使用之前就把规则说清楚</h2>
+        <p>图片的价值不仅在于拍得好，更在于用得安心。图虫把常见使用场景拆解为标准化授权方案，使用者不必逐条谈判，也能明确边界。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>个人与自媒体</h3>
+          <p>适用于公众号配图、个人博客与社交平台内容。授权范围覆盖网络展示，禁止转售原始文件，也不可用于商品包装印制。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>企业宣传与广告</h3>
+          <p>面向海报、户外广告与企业宣传物料。涉及人物肖像时，需额外确认肖像授权条款，图虫会在作品页明确标注。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>编辑出版与图书</h3>
+          <p>适用于杂志内页、图书插图与专题报道。编辑类使用通常在署名前提下放宽修改权限，但不可改变作品原意。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>定制拍摄与约拍</h3>
+          <p>当现成素材无法满足需求时，可通过图虫发起定制约拍，明确交付数量、时间与验收标准，费用按项目结算。</p>
+        </div>
+      </div>
+
+      <div class="split rev" style="margin-top:2.6rem">
+        <div>
+          <h3>为什么选择图虫的正版素材</h3>
+          <p>使用来源不明的网络图片，看似节省了成本，实则把风险留在了后面。图虫的每一张授权图片都有明确的权属记录与授权凭证，出现争议时可回溯到具体的作品与合同条目。对于品牌方而言，这种可追溯性本身就是风险管理的一部分。</p>
+          <p>同时，图虫鼓励创作者提交同一主题的系列作品。相比单张图片，系列作品在视觉上更统一，也更容易形成连续叙事，这对品牌视觉手册、年度报告与专题策划而言尤为重要。</p>
+          <ul class="ul-check">
+            <li>授权凭证随订单生成，可长期保存备查</li>
+            <li>系列化作品减少视觉断层，提升整体一致性</li>
+            <li>支持按项目打包收藏，方便与团队协作确认</li>
+            <li>人物类素材单独标注肖像授权状态</li>
+          </ul>
+        </div>
+        <div class="split-visual">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=760&q=70" alt="图虫正版图片授权相关的桌面场景，相机与洗印照片" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Journal</div>
+        <h2>图虫摄影资讯与实践观察</h2>
+        <p>围绕摄影技巧、创作趋势与行业变化，图虫持续整理一线创作者的实践记录，帮助读者把经验转化为可执行的拍摄方法。</p>
+      </div>
+
+      <div class="articles">
+        <article class="article">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>在熟悉的城市里重新找到拍摄理由</h3>
+          <p>很多摄影师习惯远行寻找题材，却忽略了日常街道的变化。改变拍摄时间、更换焦段、固定机位连续记录，往往比去一个新地方更能训练观察力。图虫上有大量城市人文作品正来自这种长期记录。</p>
+          <a class="more" href="#works">查看相关作品</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>人像约拍前，沟通比器材更重要</h3>
+          <p>约拍失败的常见原因并非设备不足，而是双方对风格和成片预期不一致。建议在拍摄前共享参考图、确认服装与场景，并明确交付张数与修图范围，这样能显著提升合作满意度。</p>
+          <a class="more" href="#works">查看相关作品</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>自然风光摄影中的留白与节奏</h3>
+          <p>大面积留白不等于画面空洞。通过前景、中景与远景的层次安排，可以让视线自然移动。图虫的风光作品常使用低饱和度处理，以保留环境本身的呼吸感。</p>
+          <a class="more" href="#works">查看相关作品</a>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>创意视觉如何服务品牌表达</h3>
+          <p>几何构图与色块对比不只是形式游戏。当画面结构与品牌调性一致时，视觉记忆点会更容易建立。图虫的创意视觉分类中，不少作品已直接用于品牌主视觉与包装延展。</p>
+          <a class="more" href="#works">查看相关作品</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt2">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于图虫的常见问题</h2>
+        <p>以下是创作者与使用方咨询较多的问题，点击展开查看说明。</p>
+      </div>
+
+      <div class="faq">
+        <details class="qa" open>
+          <summary>在图虫上传作品需要满足什么条件？</summary>
+          <div class="a">需要注册账号并完成实名信息填写，上传的作品应为本人原创且拥有完整著作权。涉及可辨识人物的作品，建议同时准备肖像授权说明；涉及航空器拍摄的内容需遵守当地管理规定。</div>
+        </details>
+        <details class="qa">
+          <summary>图虫的图片可以用于商业广告吗？</summary>
+          <div class="a">可以，但需选择对应的商业授权方案，并确认作品页标注的肖像与场地授权状态。涉及户外广告、商品包装等特殊载体时，建议提前与图虫授权团队确认使用范围与期限。</div>
+        </details>
+        <details class="qa">
+          <summary>约拍需求如何发起，费用怎么计算？</summary>
+          <div class="a">在摄影师主页或约拍入口填写拍摄主题、时间地点、交付数量与预算区间即可发起需求。费用通常按拍摄时长、成片数量与后期要求综合计算，双方确认后再进入执行环节。</div>
+        </details>
+        <details class="qa">
+          <summary>发现作品被违规使用该怎么办？</summary>
+          <div class="a">可在作品页面提交侵权线索，并附上原始文件与发布记录。图虫会协助核对授权状态并进行沟通；必要时可提供作品档案与授权记录作为维权凭证。</div>
+        </details>
+        <details class="qa">
+          <summary>收藏的作品会同步到账号吗？</summary>
+          <div class="a">会。登录状态下收藏的图虫作品会自动归类到个人收藏夹，支持按项目新建分类，方便多人协作时共享确认。未登录状态下的收藏仅在当前设备保留。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="join-box">
+        <h2>加入图虫，把你的镜头语言变成长期价值</h2>
+        <p>无论你是专注城市记录的街拍者，还是擅长人像与商业拍摄的职业摄影师，图虫都提供作品展示、版权管理与约拍接单的一体化入口。上传第一组作品，即可开始建立属于自己的图虫主页。</p>
+        <div class="cta-row" style="justify-content:center">
+          <button class="btn btn-primary" id="joinBtn">申请入驻创作者</button>
+          <button class="btn btn-ghost" id="shareBtn">复制图虫主页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>图虫</h4>
+        <p>图虫是面向摄影爱好者与创作者的正版图片社区与素材平台，提供高清摄影作品展示、版权授权与摄影师约拍服务。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#works">城市人文</a></li>
+          <li><a href="#works">自然风光</a></li>
+          <li><a href="#works">人像约拍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#license">正版授权</a></li>
+          <li><a href="#license">定制拍摄</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">创作者入驻</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#articles">摄影资讯</a></li>
+          <li><a href="#join">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 图虫 · 原创摄影社区与正版图片平台</span>
+      <span>摄影作品版权归原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+  });
+
+  /* 搜索与标签筛选 */
+  var gallery=document.getElementById('gallery');
+  var cards=Array.prototype.slice.call(gallery.querySelectorAll('.card'));
+  var chips=document.getElementById('chips').querySelectorAll('.chip');
+  var input=document.getElementById('searchInput');
+  var resultCount=document.getElementById('resultCount');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeCat==='all')||card.dataset.cat===activeCat;
+      var text=(card.dataset.key+' '+card.innerText).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var ok=catOk&&qOk;
+      card.style.display=ok?'flex':'none';
+      if(ok)shown++;
+    });
+    resultCount.textContent='共 '+shown+' 件作品';
+    emptyNote.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      c.classList.add('active');c.setAttribute('aria-selected','true');
+      activeCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  var timer;
+  input.addEventListener('input',function(){
+    clearTimeout(timer);
+    timer=setTimeout(applyFilter,180);
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+  });
+  applyFilter();
+
+  /* 点赞数字变化 */
+  gallery.addEventListener('click',function(e){
+    var btn=e.target.closest('.like');
+    if(!btn)return;
+    var span=btn.querySelector('span');
+    var base=parseInt(btn.dataset.base,10);
+    if(btn.classList.toggle('liked')){
+      span.textContent=base+1;
+      showToast('已点赞，感谢你的喜欢');
+    }else{
+      span.textContent=base;
+      showToast('已取消点赞');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href.split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('图虫主页链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('图虫主页链接：'+url);
+    }
+  });
+
+  /* 投稿/入驻入口弹窗式反馈 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('入驻申请通道已开启，请填写创作者资料');
+    setTimeout(function(){document.getElementById('works').scrollIntoView({behavior:'smooth'});},400);
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* FAQ 展开折叠：保持单开体验 */
+  var qas=document.querySelectorAll('.qa');
+  qas.forEach(function(qa){
+    qa.addEventListener('toggle',function(){
+      if(qa.open){qas.forEach(function(o){if(o!==qa)o.open=false;});}
+    });
+  });
+})();
+</script>
+</body>
+</html>
